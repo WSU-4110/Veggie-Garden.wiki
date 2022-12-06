@@ -12,9 +12,9 @@ This list is most likely unfinished, and subject to change.
 
 
 SCRUM Meetings:
-Sprint 1 - 17 hours
-Sprint 2 - 14 hours
-Sprint 3 - 22 hours
+Sprint 1 - 17 hours // 
+Sprint 2 - 14 hours // 
+Sprint 3 - 22 hours // 
 
 
 Sprint Retrospective Meetings:
